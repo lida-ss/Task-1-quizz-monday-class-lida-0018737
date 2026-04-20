@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SMOOCH</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement">
+      Complimentary shipping &amp; returns on all orders
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <div class="nav-left">
+        <a href="pages/list-products.html">Women</a>
+        <a href="pages/list-products.html">Men</a>
+        <a href="pages/list-products.html">Kids</a>
+        <a href="pages/list-products.html">Pre-Owned</a>
+      </div>
+      <a class="nav-logo" href="index.html">SMOOCH</a>
+      <div class="nav-right">
+        <a href="pages/list-products.html">Search</a>
+        <a href="pages/cart.html">Cart</a>
+        <a href="#">Account</a>
+      </div>
+    </nav>
+
+    <!-- HERO SLIDESHOW -->
+    <section class="hero" id="hero">
+      <div class="slides-track" id="slidesTrack">
+        <div class="slide">
+          <img
+            class="slide-img"
+            src="https://assets.vogue.com/photos/69e25b1ab7210502e1262ce1/16:9/w_1280%2Cc_limit/Hero%2520template.png"
+            alt="Summer 2025 Collection"
+          />
+          <div class="slide-overlay"></div>
+          <div class="slide-caption">
+            <div class="eyebrow">New Season</div>
+            <h2>Summer 2025<br />Collection</h2>
+            <a class="slide-btn" href="pages/list-products.html">Shop Now</a>
+          </div>
+        </div>
+        <div class="slide">
+          <img
+            class="slide-img"
+            src="https://freight.cargo.site/t/original/i/78d47a508b6af1cb6d56bdfd3a47786a00e65238a647c7d3306bfe5b3eba5b1a/9x16_1080x1920_CITY_BAG_CAMPAIGN_GROUP__NOLOGO_1.jpg"
+            alt="Track Sneakers"
+          />
+          <div class="slide-overlay"></div>
+          <div class="slide-caption">
+            <div class="eyebrow">Footwear</div>
+            <h2>Track Sneakers<br />— New Arrivals</h2>
+            <a class="slide-btn" href="pages/list-products.html">Shop Shoes</a>
+          </div>
+        </div>
+        <div class="slide">
+          <img
+            class="slide-img"
+            src="https://assets.vogue.com/photos/69bc0467eb42a580595bd591/16:9/w_1280,c_limit/00007-valentino-fall-2026-ready-to-wear-credit-gorunway%20copy%204%20(1).jpg"
+            alt="Bags"
+          />
+          <div class="slide-overlay"></div>
+          <div class="slide-caption">
+            <div class="eyebrow">Accessories</div>
+            <h2>Bags — Essential<br />Silhouettes</h2>
+            <a class="slide-btn" href="pages/list-products.html"
+              >Explore Bags</a
+            >
+          </div>
+        </div>
+      </div>
+      <button class="arrow prev" id="prevBtn">&#8592;</button>
+      <button class="arrow next" id="nextBtn">&#8594;</button>
+      <div class="dots" id="dotsContainer">
+        <button class="dot active" data-index="0"></button>
+        <button class="dot" data-index="1"></button>
+        <button class="dot" data-index="2"></button>
+      </div>
+      <div class="progress-bar" id="progressBar"></div>
+    </section>
+
+    <!-- CATEGORY GRID — 4 images, all uniform aspect-ratio:3/4 -->
+    <section class="cat-grid">
+      <div class="cat-item">
+        <img
+          src="https://hrd-live.cdn.scayle.cloud/images/a5e053b412e3820ad4b02b1304781bf1.jpg?brightness=1&width=922&height=1230&quality=75&bg=ffffff"
+          alt="Women's Ready-to-Wear"
+        />
+        <div class="cat-overlay">
+          <div class="cat-label">Women's Ready-to-Wear</div>
+          <div class="cat-cta">Shop Now</div>
+        </div>
+      </div>
+      <div class="cat-item">
+        <img
+          src="https://promostyl.com/wp-content/uploads/2024/06/vogueworld-balenciaga-2024-featured.jpeg"
+          alt="Men's Collection"
+        />
+        <div class="cat-overlay">
+          <div class="cat-label">Men's Collection</div>
+          <div class="cat-cta">Shop Now</div>
+        </div>
+      </div>
+      <div class="cat-item">
+        <img
+          src="https://cdn.prod.website-files.com/62ee0bbe0c783a903ecc0ddb/67534c031a402234c537affd_FLAUNT_Balenciaga%20Fall%20252.webp"
+          alt="Sneakers &amp; Shoes"
+        />
+        <div class="cat-overlay">
+          <div class="cat-label">Sneakers &amp; Shoes</div>
+          <div class="cat-cta">Shop Now</div>
+        </div>
+      </div>
+      <div class="cat-item">
+        <img
+          src="https://wwd.com/wp-content/uploads/2023/05/balenciaga_prefall_pf23_ctsy_001.jpg"
+          alt="Bags &amp; Accessories"
+        />
+        <div class="cat-overlay">
+          <div class="cat-label">Bags &amp; Accessories</div>
+          <div class="cat-cta">Shop Now</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MOST PURCHASED — 4 product cards -->
+    <div class="section-header">
+      <h2>Most Purchased</h2>
+      <a href="pages/list-products.html">View All</a>
+    </div>
+    <section class="product-grid">
+      <div class="product-card">
+        <div class="img-wrap">
+          <img
+            src="https://balenciaga.dam.kering.com/m/7cf04f132ff95c23/Medium-2.jpg"
+            alt="Triple S Sneaker"
+          />
+          <span class="badge">Best Seller</span>
+          <button class="quick-add">Quick Add</button>
+        </div>
+        <div class="product-info">
+          <div class="p-name">Triple S Sneaker</div>
+          <div class="p-price">$995.00</div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="img-wrap">
+          <img
+            src="https://balenciaga.dam.kering.com/m/7ef3fa153616552e/Medium-818432TPVK11070_G.jpg?v=3"
+            alt="Hourglass Bag"
+          />
+          <span class="badge">Top Pick</span>
+          <button class="quick-add">Quick Add</button>
+        </div>
+        <div class="product-info">
+          <div class="p-name">Hourglass Bag</div>
+          <div class="p-price">$2,450.00</div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="img-wrap">
+          <img
+            src="https://data2.nssmag.com/images/galleries/37959/accessori-insoliti-da-scoprire-nssgclub-1.jpg"
+          />
+          <button class="quick-add">Quick Add</button>
+        </div>
+        <div class="product-info">
+          <div class="p-name">Oversized Hoodie</div>
+          <div class="p-price">
+            <span class="sale">$680.00</span><span class="p-old">$850.00</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="img-wrap">
+          <img
+            src="https://assets.vogue.com/photos/6797d9dd1e8067cfd97f894f/master/w_2560%2Cc_limit/00008-toteme-fall-2025-ready-to-wear-credit-brand.jpg"
+            alt="City Bag"
+          />
+          <button class="quick-add">Quick Add</button>
+        </div>
+        <div class="product-info">
+          <div class="p-name">City Bag</div>
+          <div class="p-price">$1,750.00</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer-strip">
+      <a href="#">Sustainability</a>
+      <a href="#">Corporate</a>
+      <a href="#">Careers</a>
+      <a href="#">Accessibility</a>
+      <a href="#">Legal</a>
+      <a href="#">Cookie Settings</a>
+      <a href="#">Privacy Policy</a>
+      <span class="footer-copy">&copy; 2025 Smooch</span>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
